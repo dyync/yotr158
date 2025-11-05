@@ -147,7 +147,7 @@ def cv2_bleistift(input_img, pinsel):
     # Save output
     cv2.imwrite("wasd.png", pencil_img)
     print("Saved pencil sketch to file.")
-    return f'www.png'
+    return f'wasd.png'
 
 
 #vip oil
